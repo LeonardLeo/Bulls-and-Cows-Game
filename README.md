@@ -34,6 +34,10 @@ Open http://127.0.0.1:8080. The application uses one local in-memory game; it is
 
 Run `python -m unittest -v test_game` and `python benchmark.py`. The benchmark samples secrets using a fixed seed and reports the distribution of guesses needed by the opponent. Run `python package_app.py` to create a standalone application ZIP under `dist/`.
 
+## Measured validation
+
+The deterministic 100-secret benchmark solved all 100 sampled cases, with an average of 6.37 guesses, a median of 6.5 and a maximum of nine. These results describe the fixed sample, not an upper bound on the number of guesses for every possible secret. The [verified validation run](https://github.com/LeonardLeo/Game---Bulls-and-Cows-OOP-/actions/runs/47702830547) passed all seven automated engine and HTTP tests, built and extracted the ZIP, and successfully exercised the actual browser application at 1280 px and 390 px widths. Screenshots and the solver report are saved with the workflow artifacts.
+
 ## Scope
 
 The original console implementation has been preserved, rather than rewritten in place. The current browser version uses a single shared game for local play, limits the multiplayer size for readability, and requires no accounts or external service.

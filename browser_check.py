@@ -64,6 +64,7 @@ def review(browser):
     screenshot(page,"desktop")
     page.set_viewport_size({"width":390,"height":844})
     mobile=check_width(page)
+    assert page.locator('.table-wrap').evaluate('(e) => e.scrollWidth <= e.clientWidth+2')
     screenshot(page,"mobile")
     page.get_by_role("button",name="End game / restart").click()
     page.get_by_role("heading",name="Start a game").wait_for()
