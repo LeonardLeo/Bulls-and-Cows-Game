@@ -4,7 +4,13 @@ A four-digit guessing game built in Python with an object-oriented game engine a
 
 ![A round against the computer, with the scoreboard and guess history](docs/screenshots/desktop.jpg)
 
-[Game setup](docs/screenshots/setup.jpg) | [Mobile gameplay](docs/screenshots/mobile.jpg)
+### Game setup
+
+![Game setup with available play modes](docs/screenshots/setup.jpg)
+
+### Mobile gameplay
+
+<img src="docs/screenshots/mobile.jpg" alt="Mobile game showing the current turn, scoreboard and history" width="390">
 
 ## How to play
 
