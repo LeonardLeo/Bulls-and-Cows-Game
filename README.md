@@ -1,6 +1,10 @@
 # Bulls and Cows
 
-A four-digit guessing game built in Python with an object-oriented game engine and a local browser interface. This is a redevelopment of my earlier console-based programming project, which is retained in `Code.py`.
+A four-digit guessing game built in Python with an object-oriented game engine and a local browser interface.
+
+![A round against the computer, with the scoreboard and guess history](docs/screenshots/desktop.jpg)
+
+[Game setup](docs/screenshots/setup.jpg) | [Mobile gameplay](docs/screenshots/mobile.jpg)
 
 ## How to play
 
@@ -36,8 +40,8 @@ Run `python -m unittest -v test_game` and `python benchmark.py`. The benchmark s
 
 ## Measured validation
 
-The deterministic 100-secret benchmark solved all 100 sampled cases, with an average of 6.37 guesses, a median of 6.5 and a maximum of nine. These results describe the fixed sample, not an upper bound on the number of guesses for every possible secret. The [verified validation run](https://github.com/LeonardLeo/Game---Bulls-and-Cows-OOP-/actions/runs/47702830547) passed all seven automated engine and HTTP tests, built and extracted the ZIP, and successfully exercised the actual browser application at 1280 px and 390 px widths. Screenshots and the solver report are saved with the workflow artifacts.
+The deterministic 100-secret benchmark solved all 100 sampled cases, with an average of 6.37 guesses, a median of 6.5 and a maximum of nine. These results describe the fixed sample, not an upper bound on the number of guesses for every possible secret. The [verified validation run](https://github.com/LeonardLeo/Bulls-and-Cows-Game/actions/runs/47911061118) passed all seven automated engine and HTTP tests, built and extracted the ZIP, and successfully exercised the actual browser application at 1280 px and 390 px widths. The screenshots above were captured from that packaged browser application.
 
 ## Scope
 
-The original console implementation has been preserved, rather than rewritten in place. The current browser version uses a single shared game for local play, limits the multiplayer size for readability, and requires no accounts or external service.
+The browser version uses a single shared game for local play, limits the multiplayer size for readability, and requires no accounts or external service.
